@@ -1,0 +1,67 @@
+[
+  {
+    "name": "xTiles",
+    "description": "Visual workspace for notes, writing and creative planning.",
+    "url": "https://xtiles.app",
+    "category": "Writing",
+    "free": true,
+    "rating": 4.9,
+    "image": "https://images.unsplash.com/photo-1499750310107-5fef28a66643?w=800&q=80",
+    "tags": ["Notes", "Writing", "Planning"]
+  },
+
+  {
+    "name": "Notion",
+    "description": "All in one productivity and writing workspace.",
+    "url": "https://notion.so",
+    "category": "Productivity",
+    "free": true,
+    "rating": 4.8,
+    "image": "https://image.thum.io/get/https://notion.so",
+    "tags": ["Workspace", "Docs", "AI"]
+  },
+
+  {
+    "name": "Figma",
+    "description": "Collaborative interface and web design platform.",
+    "url": "https://figma.com",
+    "category": "Design",
+    "free": true,
+    "rating": 4.7,
+    "image": "https://images.unsplash.com/photo-1558655146-9f40138edfeb?w=800&q=80",
+    "tags": ["UI", "UX", "Design"]
+  },
+
+  {
+    "name": "Spotify",
+    "description": "Music streaming platform with millions of songs.",
+    "url": "https://spotify.com",
+    "category": "Music",
+    "free": false,
+    "rating": 4.9,
+    "image": "https://images.unsplash.com/photo-1511379938547-c1f69419868d?w=800&q=80",
+    "tags": ["Music", "Audio", "Streaming"]
+  },
+
+  {
+    "name": "Coursera",
+    "description": "Online courses from top universities.",
+    "url": "https://coursera.org",
+    "category": "Education",
+    "free": false,
+    "rating": 4.6,
+    "image": "https://images.unsplash.com/photo-1522202176988-66273c2fd55f?w=800&q=80",
+    "tags": ["Learning", "Courses", "Education"]
+  },
+
+  {
+    "name": "GitHub",
+    "description": "Platform for developers and open source projects.",
+    "url": "https://github.com",
+    "category": "Coding",
+    "free": true,
+    "rating": 5.0,
+    "image": "https://image.thum.io/get/https://github.com",
+    "tags": ["Code", "Git", "Projects"]
+  }
+]

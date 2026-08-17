@@ -1,0 +1,102 @@
+<!-- ========================= -->
+<!-- index.html -->
+<!-- ========================= -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <title>FutureDirectory</title>
+
+    <link rel="stylesheet" href="style.css"/>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="preload" href="data.json" as="fetch" crossorigin="anonymous">
+</head>
+<body>
+
+<div class="bg-blur blur-1"></div>
+<div class="bg-blur blur-2"></div>
+
+<!-- ================= SIDEBAR ================= -->
+
+<aside class="sidebar glass-heavy">
+
+    <div class="logo-box">
+        <h1>BWU</h1>
+        <p>Discover the best websites</p>
+    </div>
+
+    <div class="search-box">
+        <input type="text" id="searchInput" placeholder="Search websites...">
+    </div>
+
+    <div class="sidebar-section">
+        <div class="section-title">
+            Categories
+        </div>
+
+        <ul id="categoryList"></ul>
+    </div>
+
+    <div class="sidebar-section">
+        <div class="section-title">
+            Filters
+        </div>
+
+        <div class="filter-buttons">
+            <button class="filter-btn active" data-filter="all">All</button>
+            <button class="filter-btn" data-filter="free">Free</button>
+            <button class="filter-btn" data-filter="paid">Paid</button>
+        </div>
+    </div>
+
+    <div class="sidebar-section">
+        <div class="section-title">
+            Sort
+        </div>
+
+        <select id="sortSelect">
+            <option value="rating">Top Rated</option>
+            <option value="name">Name</option>
+        </select>
+    </div>
+
+    <div class="sidebar-section">
+        <button id="themeToggle" class="theme-btn">
+            🌙 Toggle Theme
+        </button>
+        <button id="resetFilters" class="reset-btn">
+            Reset Filters
+        </button>
+    </div>
+
+</aside>
+
+<!-- ================= MAIN ================= -->
+
+<main class="main-content">
+
+    <div class="top-header glass-heavy">
+        <div>
+            <h2 id="mainTitle">Best Websites Universe</h2>
+            <p id="resultsCount"></p>
+        </div>
+    </div>
+
+    <div id="cardsContainer" class="cards-container"></div>
+
+    <!-- PAGINATION -->
+
+    <div class="pagination glass-heavy">
+        <button id="prevPage">Prev</button>
+        <span id="pageInfo">1</span>
+        <button id="nextPage">Next</button>
+    </div>
+
+</main>
+
+<script defer src="script.js"></script>
+</body>
+</html>
